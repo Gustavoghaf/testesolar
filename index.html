@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Energia Solar em Natividade | Protótipo</title>
+    <meta name="description" content="Protótipo front-end fiel ao site principal para apresentação.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-success" href="/">Energia Solar Natividade</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="#como-funciona">Como funciona</a></li>
+            <li class="nav-item"><a class="nav-link" href="#beneficios">Benefícios</a></li>
+            <li class="nav-item"><a class="nav-link" href="#natividade">Natividade</a></li>
+            <li class="nav-item"><a class="nav-link" href="#simulador">Simulador</a></li>
+            <li class="nav-item"><a class="btn btn-success btn-sm" href="#simulador"><i data-lucide="calculator"></i> Simular</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <div class="col-lg-8">
+            <span class="eyebrow">Natividade, Tocantins</span>
+            <h1>Energia Solar em Natividade</h1>
+            <p>Economia para você. Sustentabilidade para todos.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="#como-funciona" class="btn btn-light btn-lg"><i data-lucide="sun"></i> Saiba mais</a>
+              <a href="#simulador" class="btn btn-success btn-lg"><i data-lucide="calculator"></i> Simular economia</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="como-funciona" class="section">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <span class="section-label">Como funciona</span>
+              <h2>Da luz do sol para a tomada da sua casa</h2>
+              <p>Os painéis fotovoltaicos captam a luz solar e transformam essa energia em eletricidade. O inversor adapta a energia para uso em casas, comércios, escolas, fazendas e pequenas empresas.</p>
+              <div class="steps">
+                <div><i data-lucide="panel-top"></i><strong>Painéis</strong><span>Captam a luz solar durante o dia.</span></div>
+                <div><i data-lucide="zap"></i><strong>Inversor</strong><span>Converte a energia para o padrão usado no imóvel.</span></div>
+                <div><i data-lucide="home"></i><strong>Consumo</strong><span>A energia abastece equipamentos e reduz a conta.</span></div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <img class="rounded-3 img-fluid shadow-sm" src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80" alt="Painéis solares instalados em telhado">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="beneficios" class="section section-soft">
+        <div class="container">
+          <span class="section-label">Benefícios</span>
+          <h2>Bom para famílias, comércio e produção rural</h2>
+          <div class="row g-3 mt-2">
+            <div class="col-md-6 col-xl-3">
+              <article class="benefit-card h-100">
+                <i data-lucide="piggy-bank"></i>
+                <h3>Economia</h3>
+                <p>Conta de luz menor e previsibilidade para planejar o orçamento.</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+              <article class="benefit-card h-100">
+                <i data-lucide="leaf"></i>
+                <h3>Sustentabilidade</h3>
+                <p>Menor emissão de CO2 e incentivo a uma matriz energética limpa.</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+              <article class="benefit-card h-100">
+                <i data-lucide="trending-up"></i>
+                <h3>Valorização do imóvel</h3>
+                <p>Imóveis com energia solar tendem a ganhar atratividade no mercado.</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+              <article class="benefit-card h-100">
+                <i data-lucide="shield-check"></i>
+                <h3>Independência energética</h3>
+                <p>Menor dependência de reajustes e oscilações da concessionária.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="natividade" class="section">
+        <div class="container">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-5">
+              <span class="section-label">Potencial local</span>
+              <h2>Por que Natividade combina com energia solar?</h2>
+              <p>Natividade fica no sudeste do Tocantins, em uma região de forte incidência solar. As coordenadas aproximadas são 11º42'35"S e 47º43'24"W, com altitude próxima de 323 metros.</p>
+              <p>O Tocantins possui alta disponibilidade de radiação solar ao longo do ano, o que favorece sistemas fotovoltaicos bem dimensionados.</p>
+            </div>
+            <div class="col-lg-7">
+              <div class="data-grid">
+                <div><span>Coordenadas</span><strong>11º42'35"S / 47º43'24"W</strong></div>
+                <div><span>Altitude</span><strong>323 m</strong></div>
+                <div><span>Potencial solar</span><strong>5,5 a 6,0 kWh/m²/dia</strong></div>
+                <div><span>Clima</span><strong>Clima tropical, com médias anuais elevadas</strong></div>
+              </div>
+              <p class="small text-muted mt-3">Fontes de referência: <a href="https://power.larc.nasa.gov/" target="_blank" rel="noopener">NASA POWER</a> e <a href="https://pt.wikipedia.org/wiki/Natividade_(Tocantins)" target="_blank" rel="noopener">Wikipedia - Natividade (Tocantins)</a>.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="simulador" class="section simulator-band">
+        <div class="container">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-5">
+              <span class="section-label">Simulador</span>
+              <h2>Calcule uma economia aproximada</h2>
+              <p>Informe o valor médio da sua conta de energia. O cálculo usa uma redução estimada de 80%, apenas para fins de apresentação.</p>
+            </div>
+            <div class="col-lg-7">
+              <form class="simulator" id="solarSimulator">
+                <label for="billValue" class="form-label">Valor da conta mensal</label>
+                <div class="input-group input-group-lg">
+                  <span class="input-group-text">R$</span>
+                  <input type="number" min="0" step="0.01" class="form-control" id="billValue" placeholder="350" value="350">
+                  <button class="btn btn-success" type="submit"><i data-lucide="calculator"></i> Calcular</button>
+                </div>
+                <p class="form-text">A economia calculada no protótipo é aproximada e usa uma estimativa de 80% de redução da conta de energia.</p>
+                <div class="row g-3 mt-2" id="simulationResult" aria-live="polite">
+                  <div class="col-md-4"><div class="result-box"><span>Mensal</span><strong id="monthlyResult">R$ 280,00</strong></div></div>
+                  <div class="col-md-4"><div class="result-box"><span>Anual</span><strong id="annualResult">R$ 3.360,00</strong></div></div>
+                  <div class="col-md-4"><div class="result-box"><span>25 anos</span><strong id="longResult">R$ 84.000,00</strong></div></div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-lg-6">
+              <span class="section-label">Mitos e verdades</span>
+              <h2>O que muita gente ainda confunde</h2>
+              <div class="myth-list">
+                <div><span class="false">Mito</span><p>Painel não funciona em dias nublados.</p><strong>Funciona, apenas gera menos energia que em sol forte.</strong></div>
+                <div><span class="false">Mito</span><p>É preciso muito calor.</p><strong>O principal é a luz do sol, não a temperatura.</strong></div>
+                <div><span class="false">Mito</span><p>É caro para sempre.</p><strong>O investimento costuma se pagar ao longo do tempo.</strong></div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <span class="section-label">Perguntas frequentes</span>
+              <h2>Dúvidas comuns</h2>
+              <div class="accordion" id="faqAccordion">
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq0">Quanto dura?</button>
+                  </h3>
+                  <div id="faq0" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">Sistemas fotovoltaicos costumam ter vida útil superior a 25 anos.</div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">Tem manutenção?</button>
+                  </h3>
+                  <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">Tem pouca manutenção. A limpeza e inspeções periódicas ajudam a manter o desempenho.</div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">Posso instalar em área rural?</button>
+                  </h3>
+                  <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">Sim. Áreas rurais podem se beneficiar bastante, principalmente quando há consumo diurno relevante.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-soft">
+        <div class="container">
+          <div class="d-flex justify-content-between align-items-center gap-3 mb-3">
+            <div>
+              <span class="section-label">Notícias</span>
+              <h2>Conteúdos recentes</h2>
+            </div>
+            <a href="#" class="btn btn-outline-success"><i data-lucide="newspaper"></i> Ver todas</a>
+          </div>
+          <div class="row g-3">
+            <div class="col-md-4">
+              <article class="news-card h-100">
+                <img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=900&q=80" alt="">
+                <div>
+                  <span>02/07/2026</span>
+                  <h3><a href="#">Nova parceria local</a></h3>
+                  <p>Ampliação da rede de apoio ao projeto de energia limpa em Natividade.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="news-card h-100">
+                <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=900&q=80" alt="">
+                <div>
+                  <span>01/07/2026</span>
+                  <h3><a href="#">Economia para comércio</a></h3>
+                  <p>Pequenos negócios podem reduzir custos com energia solar.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="news-card h-100">
+                <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=80" alt="">
+                <div>
+                  <span>30/06/2026</span>
+                  <h3><a href="#">Projeto rural</a></h3>
+                  <p>Aplicação em área rural com boa geração diária de energia limpa.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-lg-5">
+              <span class="section-label">Parceiros</span>
+              <h2>Quem fortalece a energia limpa na região</h2>
+              <p>Espaço de demonstração para apresentar empresas, técnicos e apoiadores do projeto.</p>
+            </div>
+            <div class="col-lg-7">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <article class="partner-card h-100">
+                    <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=900&q=80" alt="">
+                    <div>
+                      <h3>Solar Tocantins</h3>
+                      <p>Fornecedor local de soluções fotovoltaicas para casas e empresas.</p>
+                    </div>
+                  </article>
+                </div>
+                <div class="col-md-6">
+                  <article class="partner-card h-100">
+                    <img src="https://images.unsplash.com/photo-1558449028-b53a39d100fc?auto=format&fit=crop&w=900&q=80" alt="">
+                    <div>
+                      <h3>Energia Rural</h3>
+                      <p>Apoio a projetos com geração distribuída em propriedades rurais.</p>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="section">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-lg-5">
+              <span class="section-label">Contato</span>
+              <h2>Quer saber mais?</h2>
+              <p>Este protótipo não envia dados, mas mostra como a apresentação ficaria no site real.</p>
+            </div>
+            <div class="col-lg-7">
+              <form class="contact-form">
+                <div class="row g-3">
+                  <div class="col-md-6"><label class="form-label">Nome</label><input class="form-control" name="nome" required></div>
+                  <div class="col-md-6"><label class="form-label">Telefone</label><input class="form-control" name="telefone"></div>
+                  <div class="col-12"><label class="form-label">Email</label><input class="form-control" type="email" name="email" required></div>
+                  <div class="col-12"><label class="form-label">Mensagem</label><textarea class="form-control" name="mensagem" rows="4" required></textarea></div>
+                  <div class="col-12"><button class="btn btn-success btn-lg" type="button"><i data-lucide="send"></i> Enviar mensagem</button></div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer py-4">
+      <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+        <span>&copy; 2026 Energia Solar em Natividade</span>
+        <span>Protótipo de apresentação</span>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
